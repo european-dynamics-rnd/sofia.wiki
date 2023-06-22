@@ -1,5 +1,6 @@
 1. Download the files from this github Repo
 2. Navigate to folder where `docker-compose.yml` with `Command Line` 
 3. Run `docker-compose up --build -d`
-4. Sofia is started, so you can 
+4. Sofia is started, you can enter `Sofia Author Ui` on a browser by navigating to the `http://localhost:5001/` url.
+5. Default username & password are `admin` & `@dmin@`
 
