@@ -4,3 +4,4 @@
 4. Sofia is started, you can enter `Sofia Author Ui` on a browser by navigating to the `http://localhost:5001/` url.
 5. Default username & password are `admin` & `@dmin@`
 
+Have fun
