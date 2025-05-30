@@ -53,4 +53,4 @@ To set up SOFIA locally, follow these steps:
 
 For a visual walkthrough of the installation process, refer to the following tutorial video:
 
-[Mastering CMS Installation: A Step-by-Step Guide](https://www.youtube.com/watch?v=ciVRFlHjS5s)
+[Sofia CMS Installation & Architecture](https://youtu.be/ciVRFlHjS5s)
