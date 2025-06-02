@@ -23,6 +23,8 @@ To set up SOFIA locally, follow these steps:
 
 ## Containers Architecture
 
+![](md-images/a.png)
+
 
 For a visual walkthrough of the installation process, refer to the following tutorial video:
 
