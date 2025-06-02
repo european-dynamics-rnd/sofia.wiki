@@ -23,12 +23,12 @@ To set up SOFIA locally, follow these steps:
 
 ## Containers Architecture
 
-![](md-images/a.png)
+![](https://github.com/european-dynamics-rnd/sofia/blob/master/md-images/docker_containers_architecture.png)
 
 ## Video 1 Installation
 
 For a visual walkthrough of the installation process, refer to the following tutorial video:
 
-![](md-images/u1.png)
+![](https://github.com/european-dynamics-rnd/sofia/blob/master/md-images/u1.png)
 
 [Sofia CMS Installation & Architecture](https://youtu.be/ciVRFlHjS5s)
