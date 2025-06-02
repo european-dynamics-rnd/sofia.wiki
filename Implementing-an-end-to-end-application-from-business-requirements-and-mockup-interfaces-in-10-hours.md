@@ -29,6 +29,4 @@ To set up SOFIA locally, follow these steps:
 
 For a visual walkthrough of the installation process, refer to the following tutorial video:
 
-![](https://github.com/european-dynamics-rnd/sofia/blob/master/md-images/u1.png)
-
-[Sofia CMS Installation & Architecture](https://youtu.be/ciVRFlHjS5s)
+[![Sofia installation](https://github.com/european-dynamics-rnd/sofia/blob/master/md-images/u1.png)](https://youtu.be/ciVRFlHjS5s)
